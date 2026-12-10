@@ -7,4 +7,4 @@
 - Games: Hole (free), Tower Stack, Pocket Pet, Gem Swap, Road Hop, Block Burst, Mancala, Stack Smash, Fruit Merge, Tiny Town, Snake, Space Shooter, Coloring, Connect 4, Tic Tac Toe
 - Platforms: iPhone, iPad and Android (Android 8.0+)
 - Support: https://adfreegames.app/support.html · onelightmediallc@gmail.com
-- Privacy policy: https://adfreegames.app/privacy.html (no data collected)
+- Privacy policy: https://adfreegames.app/privacy.html (no personal data collected; the iPhone and iPad app sends anonymous usage statistics only)
