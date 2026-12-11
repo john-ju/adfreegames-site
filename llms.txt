@@ -8,4 +8,4 @@
 - Android: one update behind, with fifteen of these games (no Color Turf, Monster Trucks, Shack Attack or Neon Road yet) and Hole free; the update that brings it level is on its way
 - Platforms: iPhone, iPad and Android (Android 8.0+)
 - Support: https://adfreegames.app/support.html · onelightmediallc@gmail.com
-- Privacy policy: https://adfreegames.app/privacy.html (no personal data collected; the iPhone and iPad app sends anonymous usage statistics only)
+- Privacy policy: https://adfreegames.app/privacy.html (no personal data collected; only anonymous usage statistics on iPhone and iPad, and anonymous Arcade Pack purchase records)
