@@ -1,11 +1,11 @@
 # Ad-Free Games
 
-> Twenty-three kids' games in one app for iPhone and iPad, also on Android, with no ads, no tracking, no accounts and no internet needed. Five games are free to play: Hole, Space Shooter, Mancala, Connect 4 and Tic Tac Toe. One optional, one-time Arcade Pack purchase ($4.99 in the US App Store) unlocks every other game, present and future (shared with Family Sharing on iPhone and iPad). No subscriptions, no coins or gems for sale. Made by One Light Media LLC, a parent-run studio. Rated 4+.
+> Twenty-four kids' games in one app for iPhone and iPad, also on Android, with no ads, no tracking, no accounts and no internet needed. Five games are free to play: Hole, Space Shooter, Mancala, Connect 4 and Tic Tac Toe. One optional, one-time Arcade Pack purchase ($4.99 in the US App Store) unlocks every other game, present and future (shared with Family Sharing on iPhone and iPad). No subscriptions, no coins or gems for sale. Made by One Light Media LLC, a parent-run studio. Rated 4+.
 
 - App Store: https://apps.apple.com/app/id6783953439
 - Google Play: https://play.google.com/store/apps/details?id=app.adfreegames
-- Games (iPhone and iPad, 23): Hole (free), Monster Trucks, Splash Rally, Dino Wilds, Boom Hill, Color Turf, Little Fin, Shack Attack, Neon Road, Tower Stack, Mancala (free), Block Burst, Road Hop, Gem Swap, Pocket Pet, Stack Smash, Fruit Merge, Tiny Town, Connect 4 (free), Tic Tac Toe (free), Space Shooter (free), Coloring, Snake
-- Android: one update behind, with twenty-two of these games (no Splash Rally yet) and the same five free; the update that brings it level is on its way
+- Games (iPhone, iPad and Android, 24): Hole (free), Lunch Rush, Monster Trucks, Splash Rally, Dino Wilds, Boom Hill, Color Turf, Little Fin, Shack Attack, Neon Road, Tower Stack, Mancala (free), Block Burst, Road Hop, Gem Swap, Pocket Pet, Stack Smash, Fruit Merge, Tiny Town, Connect 4 (free), Tic Tac Toe (free), Space Shooter (free), Coloring, Snake
+- Android: the same twenty-four games and the same five free
 - Platforms: iPhone, iPad and Android (Android 8.0+)
 - Support: https://adfreegames.app/support.html · onelightmediallc@gmail.com
 - Privacy policy: https://adfreegames.app/privacy.html (no personal data collected; only anonymous usage statistics and anonymous Arcade Pack purchase records)
